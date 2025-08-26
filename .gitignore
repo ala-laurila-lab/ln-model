@@ -1,0 +1,10 @@
+# Temporary/backup files
+*~
+*DS_store
+*.~
+
+# Tool- or software-specific files
+.claude/
+
+# MATLAB files
+*.asv
